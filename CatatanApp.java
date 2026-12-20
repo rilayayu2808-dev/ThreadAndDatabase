@@ -12,7 +12,7 @@ public class CatatanApp extends JFrame {
     private static final String DB_URL = "jdbc:mysql://localhost:3306/catatan_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     private static final String DB_USER = "root";
     private static final String DB_PASS = "";
-    private static final int DELAY_DEMO_MS = 2000;
+    private static final int DELAY_DEMO_MS = 0;
 
     // ====================== MODEL ======================
     static class Catatan {
